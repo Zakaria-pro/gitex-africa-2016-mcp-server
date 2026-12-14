@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "gitex-africa-2026": {
+      "command": "node",
+      "args": ["C:/dev/gitex/server.js"],
+      "env": {}
+    }
+  }
+}
